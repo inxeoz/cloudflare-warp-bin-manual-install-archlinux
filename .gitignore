@@ -1,0 +1,7 @@
+# build artifacts
+*.deb
+*.zst
+*.tar
+*.tar.*
+cloudflare-warp-bin/src/
+cloudflare-warp-bin/pkg/
